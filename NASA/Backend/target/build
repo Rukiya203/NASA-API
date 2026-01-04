@@ -1,0 +1,58 @@
+{
+  "last_build_time": 1767545219181,
+  "last_update_time": 1767545219181,
+  "last_bal_toml_update_time": 1766998800939,
+  "distribution_version": "2201.13.1",
+  "last_modified_time": {
+    "Backend": 1767545176504
+  },
+  "last_build_options": {
+    "testReport": false,
+    "codeCoverage": false,
+    "skipTests": true,
+    "compilationOptions": {
+      "experimental": false,
+      "observabilityIncluded": true,
+      "cloud": "",
+      "dumpGraph": false,
+      "dumpRawGraphs": false
+    }
+  },
+  "src_meta_info": [
+    {
+      "file": "C:\\Users\\rukshan\\Desktop\\NASA\\Backend\\Ballerina.toml",
+      "hash": "f1c74843595753d6b80866ebff32825ab5016670350d68b40f670276300b3a9d",
+      "size": 134,
+      "lastModifiedTime": 1766998800939
+    },
+    {
+      "file": "C:\\Users\\rukshan\\Desktop\\NASA\\Backend\\nasa_service.bal",
+      "hash": "8d8853adeae3e0ea61554c1292fe46c8965ee6021ce58ce8208ee3ce08a9bc2b",
+      "size": 6764,
+      "lastModifiedTime": 1767545176504
+    }
+  ],
+  "target_exec_meta_info": {
+    "file": "C:\\Users\\rukshan\\Desktop\\NASA\\Backend\\target\\backup\\bin\\Backend.jar",
+    "hash": "e8882b3acd8cad01d69de5c1803ec49ccc9c3d6fbf1d1ca69e9ce1a37a72294d",
+    "size": 46106283,
+    "lastModifiedTime": 1767545220109
+  },
+  "settings_meta_info": {
+    "file": "C:\\Users\\rukshan\\.ballerina\\Settings.toml",
+    "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "size": 0,
+    "lastModifiedTime": 1751589303612
+  },
+  "ballerina_toml_meta_info": {
+    "file": "C:\\Users\\rukshan\\Desktop\\NASA\\Backend\\Ballerina.toml",
+    "hash": "f1c74843595753d6b80866ebff32825ab5016670350d68b40f670276300b3a9d",
+    "size": 134,
+    "lastModifiedTime": 1766998800939
+  },
+  "imports": [
+    "ballerina/http",
+    "ballerina/io",
+    "ballerina/jwt"
+  ]
+}
